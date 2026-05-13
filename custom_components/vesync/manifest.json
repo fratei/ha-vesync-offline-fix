@@ -1,0 +1,15 @@
+{
+  "domain": "vesync",
+  "name": "VeSync (offline-fix)",
+  "codeowners": ["@fratei"],
+  "config_flow": true,
+  "dhcp": [{ "hostname": "levoit-*" }],
+  "documentation": "https://github.com/fratei/ha-vesync-offline-fix",
+  "issue_tracker": "https://github.com/fratei/ha-vesync-offline-fix/issues",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "loggers": ["pyvesync"],
+  "quality_scale": "bronze",
+  "requirements": ["pyvesync==3.4.1"],
+  "version": "1.0.0"
+}
